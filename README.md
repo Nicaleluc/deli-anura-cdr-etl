@@ -1,5 +1,7 @@
 # deli-anura-cdr-etl — CDRs Anura → Azure SQL
 
+[![tests](https://github.com/Nicaleluc/deli-anura-cdr-etl/actions/workflows/tests.yml/badge.svg)](https://github.com/Nicaleluc/deli-anura-cdr-etl/actions/workflows/tests.yml)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.12%2B-blue)
 
